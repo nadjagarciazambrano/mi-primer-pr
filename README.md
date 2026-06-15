@@ -2,21 +2,21 @@
 
 Bienvenida a este repositorio de ejemplo.
 
-## Descripcion
+## Descripción
 
-Este proyecto es una demostracion sencilla para aprender a usar GitHub.
+Este proyecto es una demostración sencilla para aprender a usar GitHub.
 
-## Caracteristicas
+## Características
 
-- Facil de usar
+- Fácil de usar
 - Bien documentado
 - Listo para contribuir
 
-## Como empezar
+## Cómo empezar
 
 1. Clona el repositorio
-2. Lee la documentacion
-3. Haz tus cambios y abre un Pull Resquest
+2. Lee la documentación
+3. Haz tus cambios y abre un Pull Request
 
 ## Licencia
 
